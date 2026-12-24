@@ -1,0 +1,15 @@
+[
+  {"repo": "resource-manager", "title": "LU Resource Manager", "about": "Objects, missions, items, shops, loot, zones, game text and mods: everything in the game's database, and putting mods together", "window": "resource_manager", "app": "LUResourceManager.app"},
+  {"repo": "skill-editor", "title": "Skill Editor", "about": "Skills and their behavior trees", "window": "skill_editor", "app": "SkillEditor.app"},
+  {"repo": "zone-tools", "title": "Zone Editor", "about": "Zone files (.luz, .lvl) in every detail", "window": "zone_editor", "app": "ZoneEditor.app", "commands": ["zone2json", "json2zone"]},
+  {"repo": "terrain-viewer", "title": "Terrain Viewer", "about": "The ground of a zone (.raw) in 3D", "window": "terrain_viewer", "app": "TerrainViewer.app"},
+  {"repo": "navmesh-tools", "title": "Navmesh Editor", "about": "Where enemies can walk, for DarkflameServer", "window": "navmesh_editor", "app": "NavmeshEditor.app", "commands": ["navmesh_cli"]},
+  {"repo": "model-tools", "title": "NIF Viewer", "about": "Models with textures and animations (.nif, .kfm)", "window": "nif_viewer", "app": "NIFViewer.app"},
+  {"repo": "model-tools", "title": "HKX Viewer", "about": "Collision shapes (.hkx)", "window": "hkx_viewer", "app": "HKXViewer.app"},
+  {"repo": "model-tools", "title": "LXFML Viewer", "about": "Brick models (.lxfml)", "window": "lxfml_viewer", "app": "LXFMLViewer.app"},
+  {"repo": "gfx-editor", "title": "GFX Editor", "about": "The movies the game's windows and menus are made of (.gfx)", "window": "gfx_editor", "app": "GFXEditor.app"},
+  {"repo": "psb-editor", "title": "PSB Editor", "about": "Particle effects (.psb)", "window": "psb_editor", "app": "PSBEditor.app"},
+  {"repo": "audio-tools", "title": "FMOD Diff", "about": "Compares sound projects and banks (.fev, .fsb)", "window": "fmod_diff_app", "app": "FMOD Diff.app", "linux": "FMOD_Diff.AppImage", "commands": ["fmod_extract", "fmod_diff", "fdp_export", "fev_downgrade", "fsb_extract", "fsb_splice", "ndaudio_dump"]},
+  {"repo": "fdb-tools", "title": "FDB Viewer", "about": "The game's database as it is (.fdb)", "window": "fdb_viewer", "app": "FDBTools.app", "commands": ["fdb_converter"]},
+  {"repo": "pk-tools", "title": "PK Viewer", "about": "Looks into the packs of a packed client (.pk)", "window": "pk_viewer", "app": "PKTools.app", "commands": ["pk_unpack", "pk_extractor"]}
+]
