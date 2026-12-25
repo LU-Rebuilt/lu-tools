@@ -8,6 +8,8 @@ All LU-Rebuilt tools in one download, with a program that lists them, starts the
 
 What is in it: [tools.json](tools.json). Every program is also on its own at [github.com/LU-Rebuilt](https://github.com/LU-Rebuilt), where its source, its problems and its older versions are.
 
+![The start program with all tools and their versions](docs/images/lu-tools.png)
+
 ## New versions
 
 Once a day, `lu_tools` asks api.github.com for the newest release of each project and shows which are newer than yours. It sends nothing about you or your files. The check box at the bottom turns it off. It never downloads or installs anything by itself.
