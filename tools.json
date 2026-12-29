@@ -9,6 +9,7 @@
   {"repo": "model-tools", "title": "LXFML Viewer", "about": "Brick models (.lxfml)", "window": "lxfml_viewer", "app": "LXFMLViewer.app"},
   {"repo": "gfx-editor", "title": "GFX Editor", "about": "The movies the game's windows and menus are made of (.gfx)", "window": "gfx_editor", "app": "GFXEditor.app"},
   {"repo": "psb-editor", "title": "PSB Editor", "about": "Particle effects (.psb)", "window": "psb_editor", "app": "PSBEditor.app"},
+  {"repo": "audio-tools", "title": "LU Audio Editor", "about": "Plays and edits the game's sound and music (.fev, .fsb, .seq)", "window": "audio_editor", "app": "LU Audio Editor.app", "linux": "LU_Audio_Editor.AppImage"},
   {"repo": "audio-tools", "title": "FMOD Diff", "about": "Compares sound projects and banks (.fev, .fsb)", "window": "fmod_diff_app", "app": "FMOD Diff.app", "linux": "FMOD_Diff.AppImage", "commands": ["fmod_extract", "fmod_diff", "fdp_export", "fev_downgrade", "fsb_extract", "fsb_splice", "ndaudio_dump"]},
   {"repo": "fdb-tools", "title": "FDB Viewer", "about": "The game's database as it is (.fdb)", "window": "fdb_viewer", "app": "FDBTools.app", "commands": ["fdb_converter"]},
   {"repo": "pk-tools", "title": "PK Viewer", "about": "Looks into the packs of a packed client (.pk)", "window": "pk_viewer", "app": "PKTools.app", "commands": ["pk_unpack", "pk_extractor"]}

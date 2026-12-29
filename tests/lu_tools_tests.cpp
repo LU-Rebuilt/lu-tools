@@ -28,14 +28,14 @@ int main(int argc, char** argv) {
     QFile resource(":/tools.json");
     CHECK(resource.open(QIODevice::ReadOnly));
     const auto tools = read_tools(resource.readAll());
-    CHECK(tools.size() == 13);
+    CHECK(tools.size() == 14);
     for (const Tool& t : tools) CHECK(!t.repo.isEmpty() && !t.title.isEmpty() && !t.about.isEmpty() && !t.window.isEmpty() && t.app.endsWith(".app"));
     put(tools[0].file(), "");
     Window window(dir.path());
-    CHECK(window.tree()->topLevelItemCount() == 13 && window.tree()->topLevelItem(0)->text(3).isEmpty() && window.tree()->topLevelItem(1)->text(3) == "not here");
+    CHECK(window.tree()->topLevelItemCount() == 14 && window.tree()->topLevelItem(0)->text(3).isEmpty() && window.tree()->topLevelItem(1)->text(3) == "not here");
     window.answer("model-tools", list);
     int told = 0;
-    for (int i = 0; i < 13; ++i) told += window.tree()->topLevelItem(i)->text(3) == "v1.1.0 is out";
+    for (int i = 0; i < 14; ++i) told += window.tree()->topLevelItem(i)->text(3) == "v1.1.0 is out";
     CHECK(told == 3);  // its three programs
     if (argc > 1) {
         window.resize(980, 460);
